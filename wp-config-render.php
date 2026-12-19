@@ -12,6 +12,10 @@ define( 'DB_COLLATE', '' );
 // WordPress website URL
 define( 'WP_HOME', 'https://amerol-group-bsit4.onrender.com' );
 define( 'WP_SITEURL', 'https://amerol-group-bsit4.onrender.com' );
+if (isset($_SERVER['HTTP_X_FORWARDED_PROTO']) &&
+    strpos($_SERVER['HTTP_X_FORWARDED_PROTO'], 'https') !== false) {
+    $_SERVER['HTTPS'] = 'on';
+}
 
 // WordPress security keys
 define('AUTH_KEY',         'OXq{/Z*l3-P0hbk[5p|gffE,fwG-[UGp`p}<M~bIC@u Z<b+J$,}0W?P~kuy5=FL');
