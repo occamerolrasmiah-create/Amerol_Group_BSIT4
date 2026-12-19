@@ -8,6 +8,11 @@ define( 'DB_HOST', getenv('DB_HOST') ?: 'gateway01.ap-northeast-1.prod.aws.tidbc
 define( 'DB_CHARSET', 'utf8mb4' );
 define( 'DB_COLLATE', '' );
 
+
+// WordPress website URL
+define( 'WP_HOME', 'https://amerol-group-bsit4.onrender.com' );
+define( 'WP_SITEURL', 'https://amerol-group-bsit4.onrender.com' );
+
 // WordPress security keys
 define('AUTH_KEY',         'OXq{/Z*l3-P0hbk[5p|gffE,fwG-[UGp`p}<M~bIC@u Z<b+J$,}0W?P~kuy5=FL');
 define('SECURE_AUTH_KEY',  '1^|+smH.k%-,pQy;-sdoH0kVFc(2r-:.l=S>yBJIOA$!9T;@_oHY/(J/cU);H?w[');
