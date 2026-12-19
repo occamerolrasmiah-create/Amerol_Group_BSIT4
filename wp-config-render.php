@@ -20,7 +20,9 @@ define('NONCE_SALT',       '9B~X3L8Cw!u5]x?T-||+PAb-~#C4b0vw0e5$h66`%viR_-K:jnTA
 
 $table_prefix = 'wp_';
 
-define( 'WP_DEBUG', false );
+define( 'WP_DEBUG', true );
+define( 'WP_DEBUG_LOG', true );
+define( 'WP_DEBUG_DISPLAY', false );
 define( 'MYSQL_CLIENT_FLAGS', MYSQLI_CLIENT_SSL );
 
 if ( ! defined( 'ABSPATH' ) ) {
