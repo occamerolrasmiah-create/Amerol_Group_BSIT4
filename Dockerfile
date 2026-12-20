@@ -1,3 +1,4 @@
+```dockerfile
 FROM wordpress:php8.2-apache
 
 RUN apt-get update \
@@ -8,3 +9,8 @@ RUN apt-get update \
 COPY . /var/www/html/
 
 COPY wp-config-render.php /var/www/html/wp-config.php
+
+RUN mkdir -p /var/www/html/wp-content/uploads \
+    && chown -R www-data:www-data /var/www/html/wp-content/uploads \
+    && chmod -R 775 /var/www/html/wp-content/uploads
+```
